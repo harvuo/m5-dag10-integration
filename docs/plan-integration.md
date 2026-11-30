@@ -44,3 +44,21 @@ När `tillstand` anropas med `"klar"` körs `visaKlar` (**TODO 3**) som i sin tu
 - **Menyn (`#meny-lista`):**
   - `rekommendera(vader, meny)` tar fram matchande rätter och sparar resultatet i `aktuellRekommendation` (vilket gör att markeringen även överlever framtida filtreringar i den redan färdiga `ritaMeny()`).
   - `markeraRekommenderade(lista, ...)` tar emot en array av rätt-ID:n (`ratter.map(...)`) och markerar de rekommenderade rätterna direkt i den befintliga DOM-listan.
+
+# Testa i webbläsaren
+
+## (1) byt stad flera gånger snabbt (Network: Slow 3G hjälper)
+
+Väderinformationen för den senaste staden visas
+
+## (2) Offline i Network och byt stad: du ska få felrutan med Försök igen
+
+Felruta med försök igen
+
+## (3) filtrera på lunch medan en rekommendation är aktiv
+
+Rekommedationerna försvinner och bara luncherna syns
+
+## (4) ladda om
+
+Sidan laddas om med Stocklholm som förvalt samt menyn med 10 rätter och rekommendationer
